@@ -39,7 +39,7 @@ function Hero() {
           <p>
             Loved this project? Star it on{' '}
             <a
-              href="https://github.com/pavankumar2004/TravelwithAI"
+              href="https://github.com/akhila/TravelwithAI"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#7C3AED] hover:text-[#EC4899] underline transition-colors"
@@ -51,12 +51,12 @@ function Hero() {
           <p className="mt-2">
             Developed by{' '}
             <a
-              href="https://github.com/pavankumar2004/"
+              href="https://github.com/akhila/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#7C3AED] hover:text-[#EC4899] underline transition-colors"
             >
-              Pavan Kumar
+              Akhila Katihar
             </a>
             .
           </p>
